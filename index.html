@@ -207,16 +207,6 @@ footer{
 
 <body>
 
-<!-- LOGIN -->
-<div class="login-container" id="loginPage">
-    <div class="login-box">
-        <h2>Login</h2>
-        <input id="username" placeholder="Username">
-        <input id="password" type="password" placeholder="Password">
-        <button onclick="login()">Login</button>
-        <p id="error" class="error"></p>
-    </div>
-</div>
 
 <!-- MAIN APP -->
 <div id="mainSite">
@@ -272,27 +262,9 @@ footer{
 </div>
 
 <script>
-const loginPage = document.getElementById("loginPage");
 const mainSite = document.getElementById("mainSite");
 const username = document.getElementById("username");
 const password = document.getElementById("password");
-const error = document.getElementById("error");
-
-function login(){
-    if(username.value==="moki" && password.value==="rengoku"){
-        loginPage.style.display="none";
-        mainSite.style.display="block";
-        showPage("index");
-        error.innerText="";
-    }else{
-        error.innerText="Invalid username or password";
-    }
-}
-
-function logout(){
-    mainSite.style.display="none";
-    loginPage.style.display="flex";
-}
 
 function showPage(id){
     document.querySelectorAll(".page").forEach(p=>p.style.display="none");
